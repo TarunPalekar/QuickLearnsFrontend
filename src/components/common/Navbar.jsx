@@ -58,7 +58,7 @@ export default function Navbar() {
       <div className="flex w-11/12 max-w-maxContent items-center justify-between">
         {/* Logo */}
         <Link to="/" className="text-3xl text-richblack-5">
-         Quick Learns
+         EducStream
         </Link>
         {/* Navigation links */}
         <nav className="hidden md:block">
